@@ -1,0 +1,4 @@
+"Bill ID","Patient Name","Description","Amount (INR)","Payment Status","Date"
+"BILL001","shaik farhana","fever","1100","success","2026-11-28"
+"BILL002","ifraa","cold","400","Pending","2026-11-28"
+"BILL003","teju","eye problem","2700","Pending","2026-11-28"
